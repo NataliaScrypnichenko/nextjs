@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-    title: "AboutLayout metadata",
+    title: "ContactsLayout metadata",
 };
 
 type Props = {
