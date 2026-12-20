@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Menu from "@/app/components/menu/Menu";
 
 
 const geistSans = Geist({
@@ -20,8 +21,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
    <div>
-     app layout:
+     <Menu/>
      {children}
+       <hr/>
    </div>
   );
 }
